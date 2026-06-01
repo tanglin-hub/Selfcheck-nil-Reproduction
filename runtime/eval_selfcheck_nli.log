@@ -1,0 +1,15 @@
+SelfCheck-NLI initialized to device cuda
+processed 20/238 passages
+processed 40/238 passages
+processed 60/238 passages
+processed 80/238 passages
+processed 100/238 passages
+processed 120/238 passages
+processed 140/238 passages
+processed 160/238 passages
+processed 180/238 passages
+processed 200/238 passages
+processed 220/238 passages
+sentence_count 1908
+average_precision_nonfactual 0.925011
+elapsed_sec 1078.51
